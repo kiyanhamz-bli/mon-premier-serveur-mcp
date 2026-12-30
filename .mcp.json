@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
+    "mon-helper": {
+      "type": "stdio",
+      "command": "/home/hamza/mon-mcp-test/.venv/bin/python",
+      "args": [
+        "/home/hamza/mon-mcp-test/server.py"
+      ]
+    }
+  }
+}
